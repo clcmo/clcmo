@@ -208,7 +208,7 @@ Estágios Administração Pública              CETESB · RR Business
 2. ⬆️ Enviou undefined commit(s) para [clcmo/latex](https://github.com/clcmo/latex)<br>
 3. ⬆️ Enviou undefined commit(s) para [clcmo/latex](https://github.com/clcmo/latex)<br>
 4. ⬆️ Enviou undefined commit(s) para [clcmo/latex](https://github.com/clcmo/latex)<br>
-5. ⬆️ Enviou undefined commit(s) para [clcmo/urban-neon-clean-theme](https://github.com/clcmo/urban-neon-clean-theme)<br>
+5. ⬆️ Enviou undefined commit(s) para [clcmo/latex](https://github.com/clcmo/latex)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <div align="center">
