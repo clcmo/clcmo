@@ -127,7 +127,7 @@ I have a degree in Systems Analysis and Development from FATEC-SP and in Public 
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-1. Pushed undefined commit(s) to [clcmo/latex](https://github.com/clcmo/latex)<br>
+1. Starred [stefanycamposofc-oss/bau-de-almas](https://github.com/stefanycamposofc-oss/bau-de-almas)<br>
 2. Pushed undefined commit(s) to [clcmo/latex](https://github.com/clcmo/latex)<br>
 3. Pushed undefined commit(s) to [clcmo/latex](https://github.com/clcmo/latex)<br>
 4. Pushed undefined commit(s) to [clcmo/latex](https://github.com/clcmo/latex)<br>
