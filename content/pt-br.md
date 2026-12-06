@@ -194,11 +194,11 @@ Estágios Administração Pública              CETESB · RR Business
 ### 🕹️ Atividade recente
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ [hexgrad/kokoro](https://github.com/hexgrad/kokoro) marcado com estrela<br>
-2. ⭐ [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) marcado com estrela<br>
-3. ⭐ [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy) marcado com estrela<br>
-4. ⭐ [stefanycamposofc-oss/bau-de-almas](https://github.com/stefanycamposofc-oss/bau-de-almas) marcado com estrela<br>
-5. ⬆️ Enviou undefined commit(s) para [clcmo/latex](https://github.com/clcmo/latex)<br>
+1. ⭐ [CapSoftware/Cap](https://github.com/CapSoftware/Cap) marcado com estrela<br>
+2. ⭐ [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) marcado com estrela<br>
+3. ⭐ [calcom/cal.diy](https://github.com/calcom/cal.diy) marcado com estrela<br>
+4. ⭐ [hexgrad/kokoro](https://github.com/hexgrad/kokoro) marcado com estrela<br>
+5. ⭐ [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) marcado com estrela<br>
 <!--RECENT_ACTIVITY:end-->
 
 <div align="center">
