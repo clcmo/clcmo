@@ -127,11 +127,11 @@ I have a degree in Systems Analysis and Development from FATEC-SP and in Public 
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-1. Starred [hexgrad/kokoro](https://github.com/hexgrad/kokoro)<br>
-2. Starred [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)<br>
-3. Starred [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy)<br>
-4. Starred [stefanycamposofc-oss/bau-de-almas](https://github.com/stefanycamposofc-oss/bau-de-almas)<br>
-5. Pushed undefined commit(s) to [clcmo/latex](https://github.com/clcmo/latex)<br>
+1. Starred [CapSoftware/Cap](https://github.com/CapSoftware/Cap)<br>
+2. Starred [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)<br>
+3. Starred [calcom/cal.diy](https://github.com/calcom/cal.diy)<br>
+4. Starred [hexgrad/kokoro](https://github.com/hexgrad/kokoro)<br>
+5. Starred [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### On the blog
